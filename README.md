@@ -1,4 +1,4 @@
-# 📝 Blog API — INF222 TAF1
+# 📝 Blog API 
 
 API REST backend pour gérer un blog simple, développée avec Node.js et Express.
 
